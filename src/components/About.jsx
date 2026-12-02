@@ -36,21 +36,38 @@ export default function About() {
             </div>
           </div>
 
-          <ul className="about__cards">
-            {highlights.map((h, i) => (
-              <li
-                className="about__card reveal"
-                key={h.title}
-                style={{ '--d': `${0.06 * i}s` }}
-              >
-                <span className="about__icon">
-                  <Icon name={h.icon} size={20} />
-                </span>
-                <h3>{h.title}</h3>
-                <p>{h.text}</p>
-              </li>
-            ))}
-          </ul>
+          <div className="about__side">
+            <figure className="about__photo reveal">
+              <img
+                src="/portrait.jpg"
+                alt={`Portrait of ${profile.name}`}
+                width={1086}
+                height={1448}
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption className="about__photo-cap">
+                <span className="about__photo-dot" aria-hidden="true" />
+                {profile.shortName} · {profile.location}
+              </figcaption>
+            </figure>
+
+            <ul className="about__cards">
+              {highlights.map((h, i) => (
+                <li
+                  className="about__card reveal"
+                  key={h.title}
+                  style={{ '--d': `${0.06 * i}s` }}
+                >
+                  <span className="about__icon">
+                    <Icon name={h.icon} size={20} />
+                  </span>
+                  <h3>{h.title}</h3>
+                  <p>{h.text}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </div>
     </section>

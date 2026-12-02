@@ -132,7 +132,8 @@ svg {
   width: 100%;
   max-width: var(--shell);
   margin-inline: auto;
-  padding-inline: var(--gutter);
+  padding-inline: max(var(--gutter), env(safe-area-inset-right));
+  padding-inline-start: max(var(--gutter), env(safe-area-inset-left));
 }
 
 .section {
@@ -172,6 +173,7 @@ section[id] {
 .section-title {
   font-size: clamp(1.85rem, 4.4vw, 3rem);
   margin-bottom: 14px;
+  text-wrap: balance;
 }
 
 .section-lead {

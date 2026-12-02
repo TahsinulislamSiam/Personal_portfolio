@@ -1,13 +1,15 @@
 import { useEffect, useState } from 'react';
-import { profile } from '../data/content';
+import { certifications, profile } from '../data/content';
 
 const links = [
   { id: 'about', label: 'About' },
   { id: 'skills', label: 'Skills' },
   { id: 'work', label: 'Projects' },
   { id: 'journey', label: 'Journey' },
+  // Only shown once there is at least one certificate in content.js
+  { id: 'certificates', label: 'Certificates', show: certifications.length > 0 },
   { id: 'contact', label: 'Contact' },
-];
+].filter((l) => l.show !== false);
 
 export default function Nav() {
   const [scrolled, setScrolled] = useState(false);
@@ -33,8 +35,8 @@ export default function Nav() {
         <a href="#top" className="nav__brand" aria-label="Back to top">
           <span className="nav__mark">TS</span>
           <span className="nav__brandtext">
-            {profile.shortName}
-            <em>portfolio</em>
+            {profile.name} Siam
+            <em>Personal Portfolio</em>
           </span>
         </a>
 

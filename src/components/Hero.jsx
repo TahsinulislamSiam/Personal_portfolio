@@ -1,6 +1,7 @@
 import { profile, stats, marqueeTop, marqueeBottom } from '../data/content';
 import Icon from './Icon';
 import Marquee from './Marquee';
+import GradientText from './reactbits/GradientText';
 
 export default function Hero() {
   return (
@@ -13,7 +14,18 @@ export default function Hero() {
 
         <h1 className="hero__title reveal" style={{ '--d': '0.06s' }}>
           <span className="hero__title-line">Tahsinul Islam</span>
-          <span className="hero__title-line grad-text">Siam</span>
+          <span className="hero__title-line">
+            <GradientText
+              colors={['#7c5cff', '#b18cff', '#35e0c8', '#7c5cff']}
+              variant="linear"
+              angle={100}
+              scale={4}
+              animationSpeed={11}
+              glow={0.28}
+            >
+              Siam
+            </GradientText>
+          </span>
         </h1>
 
         <p className="hero__role reveal" style={{ '--d': '0.12s' }}>
@@ -31,7 +43,7 @@ export default function Hero() {
           </span>
           <span className="hero__meta-sep" aria-hidden="true" />
           <span>
-            <Icon name="spark" size={15} /> Final year, CSE
+            <Icon name="spark" size={15} /> {profile.program}
           </span>
         </div>
 

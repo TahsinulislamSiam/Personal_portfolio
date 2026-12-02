@@ -11,9 +11,9 @@ export default function Contact() {
             Let&rsquo;s build something <span className="grad-text">worth showing</span>
           </h2>
           <p className="contact__lead">
-            I&rsquo;m looking for internships and junior roles in web development, data analysis or
-            machine learning — and I&rsquo;m always up for a research conversation about RL and
-            autonomous driving.
+            I&rsquo;m looking for internships and software engineering roles across full-stack
+            development, data and machine learning — and I&rsquo;m always up for a research
+            conversation about reinforcement learning and autonomous driving.
           </p>
 
           <div className="contact__actions">

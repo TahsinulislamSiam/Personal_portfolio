@@ -1,0 +1,37 @@
+/* ---------------------------------------------------------------------------
+   Tailwind CSS v4 entry point.
+   Imported BEFORE index.css so the hand-written design system wins on ties.
+
+   The @theme block maps the site's design tokens to Tailwind utilities:
+     bg-ink, bg-surface, border-line, text-dim, text-mute, text-accent,
+     bg-accent, text-mint, font-display, font-body, font-mono
+   ------------------------------------------------------------------------- */
+@import 'tailwindcss';
+
+@theme {
+  /* surfaces */
+  --color-ink: #07080b;
+  --color-ink-soft: #0b0d12;
+  --color-surface: #10131a;
+  --color-surface-2: #14181f;
+
+  /* text */
+  --color-body: #eef1f6;
+  --color-dim: #aab3c2;
+  --color-mute: #8d95a6;
+
+  /* brand */
+  --color-accent: #7c5cff;
+  --color-mint: #35e0c8;
+  --color-line: rgba(255, 255, 255, 0.08);
+  --color-line-strong: rgba(255, 255, 255, 0.16);
+
+  /* type */
+  --font-display: 'Space Grotesk', 'Segoe UI', system-ui, sans-serif;
+  --font-body: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Code', monospace;
+
+  /* radii */
+  --radius-card: 16px;
+  --radius-card-lg: 24px;
+}

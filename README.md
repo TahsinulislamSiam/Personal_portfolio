@@ -14,18 +14,15 @@ npm run preview  # preview the production build
 
 ## Everything you edit lives in one file
 
-`src/data/content.js` — profile, stats, marquee words, skills, projects, education, timeline.
+`src/data/content.js` — profile, stats, marquee words, skills, projects, education, certifications, timeline.
 
 Template placeholders still to replace:
 
 | Field | Where | Current value |
 | --- | --- | --- |
-| `profile.email` | top of `content.js` | `hello@example.com` |
-| `profile.github` | top of `content.js` | `https://github.com/your-username` |
-| `profile.linkedin` | top of `content.js` | `https://linkedin.com/in/your-username` |
 | `profile.resume` | top of `content.js` | `#` — put a `cv.pdf` in `public/` and use `/cv.pdf` |
 | `projects[]` | same file | sample projects written as placeholders — replace with your real ones |
-| `profile.phone` | same file | unused in the UI, keep or delete |
+| `certifications[]` | same file | sample certificates — replace titles, issuers, dates, credential IDs and `href` links |
 
 ## Structure
 
@@ -46,10 +43,72 @@ src/
     Skills.jsx          skill groups with honest level chips
     Projects.jsx        project / research cards
     Journey.jsx         education card + timeline
+    Certifications.jsx  certificate grid (issuer, date, credential ID, verify link)
+    reactbits/          vendored React Bits components (MIT, https://reactbits.dev):
+                        SpotlightCard (cursor spotlight on project + certificate cards),
+                        GradientText (animated gradient on the hero name)
     Contact.jsx         contact card
     Footer.jsx
     Icon.jsx            inline SVG icon set
 ```
+
+## Styling: Tailwind v4 + the hand-written design system
+
+Tailwind is wired in **alongside** the existing CSS, so nothing visual changed.
+
+- Plugin: `@tailwindcss/vite` in `vite.config.js`
+- Entry: `src/tailwind.css` (`@import 'tailwindcss'` + an `@theme` token block)
+- Import order in `src/main.jsx`: `tailwind.css` **then** `index.css` — that puts Tailwind's
+  preflight at the bottom of the cascade, so `index.css` / `App.css` still win on conflicts.
+
+Design tokens are mapped to utilities, so you can write Tailwind that matches the site:
+
+| Utility | Value |
+| --- | --- |
+| `bg-ink`, `bg-ink-soft` | page / band background |
+| `bg-surface`, `bg-surface-2` | card surfaces |
+| `border-line`, `border-line-strong` | hairline borders |
+| `text-body`, `text-dim`, `text-mute` | text ramp |
+| `text-accent`, `bg-accent`, `text-mint` | brand violet / teal |
+| `font-display`, `font-body`, `font-mono` | the three typefaces |
+| `rounded-card`, `rounded-card-lg` | 16px / 24px radii |
+
+First component written entirely with utilities: `src/components/ScrollProgress.jsx` — the
+thin gradient reading bar at the very top of the page.
+
+```jsx
+import { profile } from '../data/content';
+
+export default function Badge() {
+  return (
+    <span className="inline-flex items-center gap-2 rounded-full border border-line
+      bg-surface px-4 py-2 font-mono text-xs uppercase tracking-widest text-mint">
+      {profile.availability}
+    </span>
+  );
+}
+```
+
+Rule of thumb: new components can use utilities freely; the existing sections keep their
+CSS classes (`hero__title`, `project`, …) because those styles already encode the layout.
+
+## Responsive behaviour
+
+| Width | Layout |
+| --- | --- |
+| > 940px | two-column about & journey, 2-col skills/projects, full nav bar |
+| ≤ 940px | single-column about/journey, hamburger + full-screen menu overlay, 2-col grids |
+| ≤ 720px | one-column skills & projects, 2×2 hero stat grid, full-width buttons |
+| ≤ 480px | tighter gutters and padding, two-line hero badge, reduced section spacing |
+| short landscape (≤ 460px tall) | compact, scrollable menu drawer |
+
+Also handled: `44px` minimum tap targets on touch devices (`@media (pointer: coarse)`), a
+step up in size for micro-labels on handsets, `viewport-fit=cover` with `env(safe-area-inset-*)`
+padding in `.shell`, and `text-wrap: balance` on headings so lines don't orphan.
+
+Checked in headless Chrome at **280, 320, 360, 375, 390, 414, 480, 600, 768, 834, 1024, 1280
+and 1440px** plus landscape phone (667×375): zero horizontal scroll, zero elements overflowing
+the viewport, and no clipped text outside the (intentionally clipped) marquees.
 
 ## Design system
 

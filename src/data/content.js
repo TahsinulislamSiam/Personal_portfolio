@@ -4,20 +4,21 @@
 // ---------------------------------------------------------------------------
 
 export const profile = {
-  name: 'Tahsinul Islam Siam',
+  name: 'Tahsinul Islam',
   shortName: 'Siam',
-  role: 'Web Developer & Data / ML Enthusiast',
+  role: 'Full-stack Developer & Data/ML Researcher',
+  program: 'Final year, Software Engineering',
   location: 'Dhaka, Bangladesh',
   tagline:
     'I build for the web, dig through data for the story inside it, and spend my research hours teaching vehicles how to make decisions.',
   intro:
-    "I'm a final-year Computer Science student at Daffodil International University who likes the messy middle between engineering and analysis — shipping clean interfaces on the front end, then training models and building reports that turn raw numbers into decisions.",
-  email: 'hello@example.com',
-  phone: '+880 1XXX-XXXXXX',
-  github: 'https://github.com/your-username',
-  linkedin: 'https://linkedin.com/in/your-username',
+    "I'm a final-year Software Engineering student at Daffodil International University who likes the messy middle between engineering and analysis — shipping clean interfaces and solid APIs on one side, then training models and building reports that turn raw numbers into decisions on the other.",
+  email: 'mohammadsiam8760@gmail.com',
+  phone: '',
+  github: 'https://github.com/TahsinulislamSiam',
+  linkedin: 'https://www.linkedin.com/in/tahsinul-islam-639004305/',
   resume: '#',
-  availability: 'Open to internships & junior roles',
+  availability: 'Open to internships & software engineering roles',
 };
 
 export const stats = [
@@ -42,23 +43,25 @@ export const marqueeTop = [
 ];
 
 export const marqueeBottom = [
-  'React',
   'JavaScript',
+  'TypeScript',
   'Python',
-  'Pandas',
-  'Scikit-learn',
-  'D3.js / Plotly',
-  'TensorFlow',
-  'Git & GitHub',
+  'React.js',
+  'Next.js',
+  'Node.js',
+  'NestJS',
+  'FastAPI',
+  'MongoDB',
+  'PostgreSQL',
   'SQL',
-  'Research Writing',
+  'Git & GitHub',
 ];
 
 // Hero-side capability list
 export const highlights = [
   {
-    title: 'Web Development',
-    text: 'Responsive, accessible interfaces and full front-end builds with React and modern CSS.',
+    title: 'Full-stack Development',
+    text: 'Front end in React and Next.js, back end in Node/NestJS or FastAPI, with typed contracts end to end.',
     icon: 'code',
   },
   {
@@ -80,19 +83,29 @@ export const highlights = [
 
 export const skillGroups = [
   {
-    title: 'Web Development',
+    title: 'Languages',
     level: 'Comfortable',
-    items: ['HTML5 & CSS3', 'JavaScript (ES6+)', 'React', 'Responsive design', 'Git & GitHub', 'REST APIs'],
+    items: ['JavaScript', 'TypeScript', 'Python', 'SQL', 'HTML5 & CSS3'],
   },
   {
-    title: 'Data & Analysis',
+    title: 'Backend & Databases',
     level: 'Comfortable',
-    items: ['Python', 'Pandas', 'NumPy', 'SQL', 'Excel / Sheets', 'Plotly & Matplotlib', 'Power BI basics'],
+    items: ['Node.js', 'NestJS', 'FastAPI', 'REST APIs', 'PostgreSQL', 'MongoDB', 'SQL'],
   },
   {
-    title: 'Machine Learning',
+    title: 'Frontend',
+    level: 'Comfortable',
+    items: ['React.js', 'Next.js', 'Responsive design', 'Git & GitHub'],
+  },
+  {
+    title: 'Foundations',
+    level: 'Solid',
+    items: ['Data structures & algorithms', 'OOP', 'Design patterns', 'Software architecture'],
+  },
+  {
+    title: 'Data & Machine Learning',
     level: 'Working',
-    items: ['Scikit-learn', 'Model evaluation', 'Feature engineering', 'TensorFlow (learning)', 'PyTorch (learning)'],
+    items: ['Pandas', 'NumPy', 'Scikit-learn', 'Plotly & Matplotlib', 'Model evaluation'],
   },
   {
     title: 'Research',
@@ -178,10 +191,54 @@ export const projects = [
 export const education = [
   {
     period: '2023 — 2027 (expected)',
-    title: 'B.Sc. in Computer Science & Engineering',
+    title: 'B.Sc. in Software Engineering',
     place: 'Daffodil International University — Dhaka, Bangladesh',
     detail:
-      'Currently in my 4th year, graduating April 2027. Approximate CGPA 3.80 / 4.00. Coursework spanning data structures, machine learning, database systems and software engineering.',
+      'Currently in my final year, graduating April 2027. Approximate CGPA 3.80 / 4.00. Coursework spanning data structures and algorithms, OOP, design patterns, software architecture, databases and machine learning.',
+  },
+];
+
+// ---------------------------------------------------------------------------
+// Certifications. Add as many as you like — the grid fills automatically.
+// `title` and `issuer` are required; the rest are optional.
+//   href:         link to the credential / certificate page ("#" hides the link)
+//   credentialId: the ID printed on the certificate, shown in the card footer
+//   skills:       short tags for what the certificate covered
+// Keep them newest-first; the order here is the order on the page.
+// ---------------------------------------------------------------------------
+export const certifications = [
+  // ---- EXAMPLE ENTRIES — delete/replace with your real certificates ----
+  {
+    title: 'Machine Learning Specialization',
+    issuer: 'Coursera · DeepLearning.AI',
+    date: '2025',
+    credentialId: 'ABCD1234EFGH',
+    href: 'https://www.coursera.org/account/accomplishments/verify/XXXX',
+    skills: ['Supervised learning', 'Neural networks', 'Model evaluation'],
+  },
+  {
+    title: 'Data Analysis with Python',
+    issuer: 'freeCodeCamp',
+    date: '2025',
+    credentialId: '',
+    href: 'https://www.freecodecamp.org/certification/XXXX/data-analysis-with-python',
+    skills: ['Pandas', 'NumPy', 'Data cleaning'],
+  },
+  {
+    title: 'Full-Stack Web Development Bootcamp',
+    issuer: 'Udemy',
+    date: '2024',
+    credentialId: 'UC-XXXXXXXX',
+    href: 'https://www.udemy.com/certificate/UC-XXXXXXXX/',
+    skills: ['React', 'Node.js', 'REST APIs'],
+  },
+  {
+    title: 'SQL for Data Science',
+    issuer: 'Coursera · UC Davis',
+    date: '2024',
+    credentialId: '',
+    href: '',
+    skills: ['SQL', 'Joins', 'Aggregation'],
   },
 ];
 
@@ -195,7 +252,7 @@ export const timeline = [
   {
     period: '2026',
     title: 'Building a public portfolio of work',
-    text: 'Turning coursework and side projects into documented, explainable case studies.',
+    text: 'Turning projects into documented case studies with real code behind them.',
   },
   {
     period: '2025',
@@ -205,6 +262,6 @@ export const timeline = [
   {
     period: '2023',
     title: 'Started at Daffodil International University',
-    text: 'Began my CS degree and my first real web projects.',
+    text: 'Began my Software Engineering degree and my first real full-stack projects.',
   },
 ];
