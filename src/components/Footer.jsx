@@ -1,4 +1,5 @@
 import { profile } from '../data/content';
+import Logo from './Logo';
 
 const YEAR = new Date().getFullYear();
 
@@ -7,7 +8,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="shell footer__inner">
         <p className="footer__name">
-          <span className="nav__mark nav__mark--sm">TS</span>
+          <Logo size={26} />
           {profile.name}
         </p>
         <p className="footer__meta">

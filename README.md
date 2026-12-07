@@ -12,6 +12,18 @@ npm run build    # production build into dist/
 npm run preview  # preview the production build
 ```
 
+## Brand assets
+
+| File | Used for |
+| --- | --- |
+| `public/logo-mark.png` | nav + footer logo tile (transparent monogram cut from your logo art) |
+| `public/logo.png` | favicon / apple touch icon (monogram on the navy plate) |
+| `public/logo-og.jpg` | social preview image (`og:image`) — the full TS wordmark banner |
+| `public/portrait.jpg` | About section photo |
+
+The tile itself is styled in `App.css` under `.logo` — edit its background, rim colour or radius
+there. Swap `logo-mark.png` for a new export to change the mark.
+
 ## Everything you edit lives in one file
 
 `src/data/content.js` — profile, stats, marquee words, skills, projects, education, certifications, timeline.
@@ -116,7 +128,7 @@ Tokens are in `src/index.css` under `:root`:
 
 - accent `#7c5cff` → `#35e0c8` gradient
 - background `#07080b` with ambient radial glows and a masked grid
-- fonts: Space Grotesk (display), Inter (body), JetBrains Mono (labels)
+- fonts: Bricolage Grotesque (display, variable + optical sizing), Inter (body), JetBrains Mono (labels)
 
 `prefers-reduced-motion` is respected — marquees stop and reveals render immediately.
 

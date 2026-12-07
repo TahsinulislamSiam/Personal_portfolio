@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Illustration: browser window with a portfolio hero layout">
+  <defs>
+    <linearGradient id="pfBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06303a"/>
+      <stop offset="1" stop-color="#02100f"/>
+    </linearGradient>
+    <linearGradient id="pfMint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#003d4d"/>
+      <stop offset="1" stop-color="#00c996"/>
+    </linearGradient>
+    <linearGradient id="pfText" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00c996"/>
+      <stop offset="1" stop-color="#8bffdd"/>
+    </linearGradient>
+    <pattern id="pfGrid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#7fe9cf" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#pfBg)"/>
+  <rect width="1200" height="750" fill="url(#pfGrid)"/>
+
+  <!-- browser frame -->
+  <g transform="translate(110 84)">
+    <rect width="980" height="582" rx="24" fill="#041518" fill-opacity="0.92" stroke="#00c996" stroke-opacity="0.26" stroke-width="2"/>
+    <!-- title bar -->
+    <path d="M0 56 H980" stroke="#00c996" stroke-opacity="0.18" stroke-width="2"/>
+    <g transform="translate(28 28)">
+      <circle r="7" cx="0" cy="0" fill="#00c996" fill-opacity="0.7"/>
+      <circle r="7" cx="26" cy="0" fill="#00c996" fill-opacity="0.35"/>
+      <circle r="7" cx="52" cy="0" fill="#00c996" fill-opacity="0.2"/>
+    </g>
+    <rect x="120" y="18" width="300" height="20" rx="10" fill="#ffffff" fill-opacity="0.06"/>
+
+    <!-- nav -->
+    <g transform="translate(40 96)">
+      <rect width="26" height="26" rx="8" fill="url(#pfMint)"/>
+      <rect x="38" y="8" width="86" height="10" rx="5" fill="#ffffff" fill-opacity="0.5"/>
+      <g fill="#ffffff" fill-opacity="0.22">
+        <rect x="620" y="9" width="56" height="9" rx="4.5"/>
+        <rect x="692" y="9" width="56" height="9" rx="4.5"/>
+        <rect x="764" y="9" width="56" height="9" rx="4.5"/>
+      </g>
+      <rect x="838" y="0" width="62" height="26" rx="13" fill="none" stroke="#00c996" stroke-opacity="0.5" stroke-width="1.6"/>
+    </g>
+
+    <!-- hero copy -->
+    <g transform="translate(40 186)">
+      <rect width="150" height="24" rx="12" fill="#00c996" fill-opacity="0.12" stroke="#00c996" stroke-opacity="0.3"/>
+      <rect x="16" y="8" width="118" height="8" rx="4" fill="#8bffdd" fill-opacity="0.5"/>
+
+      <rect y="56" width="430" height="34" rx="8" fill="#ffffff" fill-opacity="0.72"/>
+      <rect y="104" width="300" height="34" rx="8" fill="url(#pfText)"/>
+      <rect y="164" width="400" height="10" rx="5" fill="#ffffff" fill-opacity="0.18"/>
+      <rect y="186" width="360" height="10" rx="5" fill="#ffffff" fill-opacity="0.14"/>
+
+      <rect y="226" width="150" height="44" rx="22" fill="url(#pfMint)"/>
+      <rect x="166" y="226" width="150" height="44" rx="22" fill="none" stroke="#00c996" stroke-opacity="0.45" stroke-width="1.6"/>
+
+      <g fill="#ffffff" fill-opacity="0.1">
+        <rect y="304" width="110" height="40" rx="10"/>
+        <rect x="126" y="304" width="110" height="40" rx="10"/>
+        <rect x="252" y="304" width="110" height="40" rx="10"/>
+      </g>
+    </g>
+
+    <!-- portrait card -->
+    <g transform="translate(600 176)">
+      <rect width="330" height="352" rx="22" fill="#0a2427" stroke="#00c996" stroke-opacity="0.25" stroke-width="1.6"/>
+      <circle cx="165" cy="140" r="72" fill="url(#pfMint)" fill-opacity="0.55"/>
+      <path d="M60 352 C 60 260, 270 260, 270 352 Z" fill="#00c996" fill-opacity="0.28"/>
+      <g stroke="#00c996" stroke-opacity="0.45" stroke-width="1.6" fill="none">
+        <path d="M0 0 L330 0"/>
+      </g>
+      <g fill="#ffffff" fill-opacity="0.12">
+        <rect x="36" y="300" width="150" height="10" rx="5"/>
+        <rect x="36" y="320" width="100" height="10" rx="5"/>
+      </g>
+    </g>
+  </g>
+</svg>

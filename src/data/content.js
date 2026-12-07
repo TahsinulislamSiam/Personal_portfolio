@@ -117,6 +117,46 @@ export const skillGroups = [
 // Replace these with your real projects. `featured: true` gets the wide card.
 export const projects = [
   {
+    title: 'FixFlow — Smart Maintenance SaaS',
+    year: '2026',
+    category: 'Full-stack SaaS',
+    summary:
+      'A maintenance management platform: report a fault with photos and GPS, let an AI triage engine categorise it, auto-assign the best technician, then track the repair with live SLA analytics.',
+    bullets: [
+      'Four role-based portals — reporter, technician, manager, admin — over one PostgreSQL schema',
+      'Transparent skill-and-workload scorer that explains why each technician was chosen',
+      'Socket.IO pushes ticket updates, comments and SLA breaches in real time',
+      'In-house NLP triage engine predicts category, urgency and safety flags',
+    ],
+    tags: ['React', 'Node.js', 'Express', 'PostgreSQL', 'Prisma', 'Socket.IO'],
+    links: [
+      { label: 'Live demo', href: 'https://fixflow1.netlify.app/' },
+      { label: 'Repository', href: 'https://github.com/TahsinulislamSiam/FixFlow-Smart-Management-system-SaaS' },
+    ],
+    image: '/projects/fixflow.jpg',
+    imageAlt: 'FixFlow landing page and reporter sign-in screen',
+    featured: true,
+  },
+  {
+    title: 'Gadget_Mania — Gadget Storefront',
+    year: '2025',
+    category: 'Frontend / E-commerce',
+    summary:
+      'A dark-neon storefront for phones, laptops and cameras: faceted catalogue browsing, full-text search, and a client-side cart and wishlist that survive a refresh.',
+    bullets: [
+      'Faceted filters, seven sort modes and search kept in the URL, so any view is shareable',
+      'Slide-over cart with savings, delivery and free-shipping progress, saved to localStorage',
+      'Keyboard-friendly search typeahead, focus rings and reduced-motion support',
+    ],
+    tags: ['React', 'Vite', 'Tailwind CSS', 'React Router'],
+    links: [
+      { label: 'Live demo', href: 'https://gadgetmania1.netlify.app/' },
+      { label: 'Repository', href: 'https://github.com/TahsinulislamSiam/Gadget_Mania' },
+    ],
+    image: '/projects/gadgetmania.jpg',
+    imageAlt: 'Gadget_Mania storefront home page with hero and product card',
+  },
+  {
     title: 'RL Agent for Autonomous Lane Keeping',
     year: '2025 — ongoing',
     category: 'Research / Reinforcement Learning',
@@ -129,7 +169,8 @@ export const projects = [
     ],
     tags: ['Python', 'Reinforcement Learning', 'Simulation'],
     links: [{ label: 'Repository', href: '#' }, { label: 'Write-up', href: '#' }],
-    featured: true,
+    image: '/projects/rl-lane.svg',
+    imageAlt: 'Illustration of a lane-keeping agent on a simulated road with a reward curve',
   },
   {
     title: 'Sales Performance Dashboard',
@@ -144,6 +185,8 @@ export const projects = [
     ],
     tags: ['Python', 'Pandas', 'Plotly', 'Data Viz'],
     links: [{ label: 'Live demo', href: '#' }, { label: 'Code', href: '#' }],
+    image: '/projects/sales-dashboard.svg',
+    imageAlt: 'Illustration of an analytics dashboard with KPI tiles, trend line and bars',
   },
   {
     title: 'Customer Churn Prediction Model',
@@ -158,6 +201,8 @@ export const projects = [
     ],
     tags: ['Scikit-learn', 'Python', 'Classification'],
     links: [{ label: 'Code', href: '#' }],
+    image: '/projects/churn-model.svg',
+    imageAlt: 'Illustration of a decision tree and confusion matrix for a churn model',
   },
   {
     title: 'Business Requirements Case Study',
@@ -172,6 +217,8 @@ export const projects = [
     ],
     tags: ['Requirement Analysis', 'Process Mapping', 'Documentation'],
     links: [{ label: 'Read the case study', href: '#' }],
+    image: '/projects/business-case.svg',
+    imageAlt: 'Illustration of a process map with friction callouts and recommendations',
   },
   {
     title: 'Portfolio Website',
@@ -185,6 +232,8 @@ export const projects = [
     ],
     tags: ['React', 'Vite', 'CSS'],
     links: [{ label: 'Repository', href: '#' }],
+    image: '/projects/portfolio-site.svg',
+    imageAlt: 'Illustration of a browser window showing the portfolio hero layout',
   },
 ];
 
@@ -239,6 +288,21 @@ export const certifications = [
     credentialId: '',
     href: '',
     skills: ['SQL', 'Joins', 'Aggregation'],
+  },
+];
+
+export const approach = [
+  {
+    title: 'Understand the problem first',
+    text: 'Read the data, sketch the flow, then choose the tool. The shortest path to a wrong answer is jumping into code.',
+  },
+  {
+    title: 'Build the honest version',
+    text: 'Working software that says what it cannot do beats a demo that hides its edges.',
+  },
+  {
+    title: 'Measure, then explain',
+    text: 'Numbers without context are noise — every chart and model ships with a plain-language read.',
   },
 ];
 

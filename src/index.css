@@ -10,14 +10,18 @@
   --line-strong: rgba(255, 255, 255, 0.16);
 
   --text: #eef1f6;
-  --text-dim: #aab3c2;
-  --text-mute: #8d95a6;
+  --text-dim: #b3bccb;
+  --text-mute: #98a1b3;
 
-  --accent: #7c5cff;
-  --accent-2: #35e0c8;
-  --accent-soft: rgba(124, 92, 255, 0.14);
+  /* brand gradient: deep teal -> mint */
+  --accent: #003d4d;
+  --accent-2: #00c996;
+  --accent-soft: rgba(0, 201, 150, 0.14);
+  --accent-ink: #03211d;
 
-  --grad: linear-gradient(100deg, #7c5cff 0%, #b18cff 42%, #35e0c8 100%);
+  --grad: linear-gradient(100deg, #003d4d 0%, #0a8a80 45%, #00c996 100%);
+  --grad-btn: linear-gradient(100deg, #003d4d 0%, #00847a 52%, #00c996 100%);
+  --grad-text: linear-gradient(100deg, #00c996 0%, #8bffdd 46%, #0aa89a 100%);
 
   --radius-sm: 10px;
   --radius: 16px;
@@ -26,7 +30,7 @@
   --shell: 1160px;
   --gutter: clamp(20px, 5vw, 56px);
 
-  --font-display: 'Space Grotesk', 'Segoe UI', system-ui, sans-serif;
+  --font-display: 'Bricolage Grotesque', 'Space Grotesk', 'Segoe UI', system-ui, sans-serif;
   --font-body: 'Inter', 'Segoe UI', system-ui, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Code', monospace;
 
@@ -63,9 +67,9 @@ body::before {
   inset: 0;
   z-index: -2;
   background:
-    radial-gradient(760px 520px at 12% -8%, rgba(124, 92, 255, 0.20), transparent 65%),
-    radial-gradient(620px 460px at 92% 4%, rgba(53, 224, 200, 0.11), transparent 62%),
-    radial-gradient(900px 700px at 50% 106%, rgba(124, 92, 255, 0.10), transparent 68%);
+    radial-gradient(760px 520px at 12% -8%, rgba(0, 61, 77, 0.55), transparent 66%),
+    radial-gradient(620px 460px at 92% 4%, rgba(0, 201, 150, 0.13), transparent 62%),
+    radial-gradient(900px 700px at 50% 106%, rgba(0, 128, 120, 0.16), transparent 68%);
   pointer-events: none;
 }
 
@@ -89,9 +93,12 @@ h2,
 h3,
 h4 {
   font-family: var(--font-display);
-  font-weight: 600;
-  line-height: 1.1;
-  letter-spacing: -0.025em;
+  font-weight: 620;
+  font-optical-sizing: auto;
+  font-synthesis-weight: none;
+  line-height: 1.08;
+  letter-spacing: -0.028em;
+  text-wrap: balance;
   margin: 0;
 }
 
@@ -117,8 +124,8 @@ svg {
 }
 
 ::selection {
-  background: rgba(124, 92, 255, 0.4);
-  color: #fff;
+  background: rgba(0, 201, 150, 0.34);
+  color: #eafff8;
 }
 
 :focus-visible {
@@ -155,8 +162,8 @@ section[id] {
   align-items: center;
   gap: 10px;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.22em;
+  font-size: 0.76rem;
+  letter-spacing: 0.17em;
   text-transform: uppercase;
   color: var(--accent-2);
   margin-bottom: 18px;
@@ -171,19 +178,24 @@ section[id] {
 }
 
 .section-title {
-  font-size: clamp(1.85rem, 4.4vw, 3rem);
-  margin-bottom: 14px;
+  font-size: clamp(1.9rem, 4.6vw, 3.15rem);
+  font-weight: 640;
+  letter-spacing: -0.032em;
+  line-height: 1.04;
+  margin-bottom: 16px;
   text-wrap: balance;
 }
 
 .section-lead {
   color: var(--text-dim);
-  max-width: 60ch;
-  font-size: clamp(0.95rem, 1.6vw, 1.06rem);
+  max-width: 58ch;
+  font-size: clamp(0.97rem, 1.6vw, 1.08rem);
+  line-height: 1.65;
+  text-wrap: pretty;
 }
 
 .grad-text {
-  background: var(--grad);
+  background: var(--grad-text);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;

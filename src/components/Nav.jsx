@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { certifications, profile } from '../data/content';
+import Logo from './Logo';
 
 const links = [
   { id: 'about', label: 'About' },
@@ -33,7 +34,7 @@ export default function Nav() {
     <header className={`nav ${scrolled ? 'nav--scrolled' : ''}`}>
       <div className="nav__inner shell">
         <a href="#top" className="nav__brand" aria-label="Back to top">
-          <span className="nav__mark">TS</span>
+          <Logo size={40} label={`${profile.name} logo`} />
           <span className="nav__brandtext">
             {profile.name} Siam
             <em>Personal Portfolio</em>

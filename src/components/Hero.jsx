@@ -16,7 +16,7 @@ export default function Hero() {
           <span className="hero__title-line">Tahsinul Islam</span>
           <span className="hero__title-line">
             <GradientText
-              colors={['#7c5cff', '#b18cff', '#35e0c8', '#7c5cff']}
+              colors={['#00c996', '#8bffdd', '#0a8a80', '#00c996']}
               variant="linear"
               angle={100}
               scale={4}

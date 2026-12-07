@@ -47,7 +47,7 @@ export default function Certifications() {
                   boxShadow: 'none',
                   '--spotlight-card-border': 'transparent',
                 }}
-                spotlightColor="rgba(53, 224, 200, 1)"
+                spotlightColor="rgba(0, 201, 150, 1)"
                 intensity={0.13}
                 spotlightSize={260}
                 softness={0.8}

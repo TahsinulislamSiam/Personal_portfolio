@@ -13,7 +13,7 @@ function ProjectCard({ p, index }) {
         boxShadow: 'none',
         '--spotlight-card-border': 'transparent',
       }}
-      spotlightColor="rgba(124, 92, 255, 1)"
+      spotlightColor="rgba(0, 201, 150, 1)"
       intensity={0.16}
       spotlightSize={360}
       softness={0.78}
@@ -22,7 +22,18 @@ function ProjectCard({ p, index }) {
       smoothing={0.35}
     >
       <div className="project__body">
-        <header className="project__head">
+        {p.image && (
+          <figure className="project__media">
+            <img
+              src={p.image}
+              alt={p.imageAlt || `${p.title} preview`}
+              decoding="async"
+            />
+          </figure>
+        )}
+
+        <div className="project__inner">
+          <header className="project__head">
           <span className="project__index">{String(index + 1).padStart(2, '0')}</span>
           <span className="project__year">{p.year}</span>
         </header>
@@ -52,6 +63,7 @@ function ProjectCard({ p, index }) {
             </a>
           ))}
         </footer>
+        </div>
       </div>
     </SpotlightCard>
   );
