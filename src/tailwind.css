@@ -4,25 +4,25 @@
 
    The @theme block maps the site's design tokens to Tailwind utilities:
      bg-ink, bg-surface, border-line, text-dim, text-mute, text-accent,
-     bg-accent, text-mint, font-display, font-body, font-mono
+     bg-accent, text-ember, font-display, font-body, font-mono
    ------------------------------------------------------------------------- */
 @import 'tailwindcss';
 
 @theme {
   /* surfaces */
-  --color-ink: #07080b;
-  --color-ink-soft: #0b0d12;
-  --color-surface: #10131a;
-  --color-surface-2: #14181f;
+  --color-ink: #080506;
+  --color-ink-soft: #0c0708;
+  --color-surface: #140a0b;
+  --color-surface-2: #1a0d0e;
 
   /* text */
-  --color-body: #eef1f6;
-  --color-dim: #aab3c2;
-  --color-mute: #8d95a6;
+  --color-body: #f6eeec;
+  --color-dim: #c0b0ad;
+  --color-mute: #a39491;
 
   /* brand */
-  --color-accent: #003d4d;
-  --color-mint: #00c996;
+  --color-accent: #870000;
+  --color-ember: #ff8a63;
   --color-line: rgba(255, 255, 255, 0.08);
   --color-line-strong: rgba(255, 255, 255, 0.16);
 

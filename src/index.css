@@ -2,26 +2,26 @@
    Design tokens + global styles
    ========================================================================= */
 :root {
-  --bg: #07080b;
-  --bg-soft: #0b0d12;
-  --surface: #10131a;
-  --surface-2: #14181f;
+  --bg: #080506;
+  --bg-soft: #0c0708;
+  --surface: #140a0b;
+  --surface-2: #1a0d0e;
   --line: rgba(255, 255, 255, 0.08);
   --line-strong: rgba(255, 255, 255, 0.16);
 
-  --text: #eef1f6;
-  --text-dim: #b3bccb;
-  --text-mute: #98a1b3;
+  --text: #f6eeec;
+  --text-dim: #c0b0ad;
+  --text-mute: #a39491;
 
-  /* brand gradient: deep teal -> mint */
-  --accent: #003d4d;
-  --accent-2: #00c996;
-  --accent-soft: rgba(0, 201, 150, 0.14);
-  --accent-ink: #03211d;
+  /* brand gradient: deep crimson -> ember black */
+  --accent: #870000;
+  --accent-2: #ff8a63;
+  --accent-soft: rgba(255, 106, 61, 0.14);
+  --accent-ink: #1a0503;
 
-  --grad: linear-gradient(100deg, #003d4d 0%, #0a8a80 45%, #00c996 100%);
-  --grad-btn: linear-gradient(100deg, #003d4d 0%, #00847a 52%, #00c996 100%);
-  --grad-text: linear-gradient(100deg, #00c996 0%, #8bffdd 46%, #0aa89a 100%);
+  --grad: linear-gradient(100deg, #870000 0%, #6a0d06 48%, #190a05 100%);
+  --grad-btn: linear-gradient(100deg, #a51212 0%, #870000 44%, #2a0b04 100%);
+  --grad-text: linear-gradient(100deg, #ffb199 0%, #ff6a45 45%, #c11c1c 100%);
 
   --radius-sm: 10px;
   --radius: 16px;
@@ -67,9 +67,9 @@ body::before {
   inset: 0;
   z-index: -2;
   background:
-    radial-gradient(760px 520px at 12% -8%, rgba(0, 61, 77, 0.55), transparent 66%),
-    radial-gradient(620px 460px at 92% 4%, rgba(0, 201, 150, 0.13), transparent 62%),
-    radial-gradient(900px 700px at 50% 106%, rgba(0, 128, 120, 0.16), transparent 68%);
+    radial-gradient(760px 520px at 12% -8%, rgba(135, 0, 0, 0.45), transparent 66%),
+    radial-gradient(620px 460px at 92% 4%, rgba(255, 106, 61, 0.10), transparent 62%),
+    radial-gradient(900px 700px at 50% 106%, rgba(122, 20, 8, 0.22), transparent 68%);
   pointer-events: none;
 }
 
@@ -124,8 +124,8 @@ svg {
 }
 
 ::selection {
-  background: rgba(0, 201, 150, 0.34);
-  color: #eafff8;
+  background: rgba(255, 90, 50, 0.3);
+  color: #fff2ec;
 }
 
 :focus-visible {

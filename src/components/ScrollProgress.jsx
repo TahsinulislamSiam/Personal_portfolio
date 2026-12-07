@@ -24,7 +24,7 @@ export default function ScrollProgress() {
   return (
     <div className="pointer-events-none fixed inset-x-0 top-0 z-60 h-0.5" aria-hidden="true">
       <div
-        className="h-full origin-left bg-linear-to-r from-accent to-mint transition-transform duration-150 ease-out"
+        className="h-full origin-left bg-linear-to-r from-ember to-accent transition-transform duration-150 ease-out"
         style={{ transform: `scaleX(${progress})` }}
       />
     </div>

@@ -1,24 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Illustration: perspective road with a lane-keeping agent">
   <defs>
     <linearGradient id="rlBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#06303a"/>
-      <stop offset="0.55" stop-color="#04222a"/>
-      <stop offset="1" stop-color="#02100f"/>
+      <stop offset="0" stop-color="#2b0d08"/>
+      <stop offset="0.55" stop-color="#150806"/>
+      <stop offset="1" stop-color="#0a0403"/>
     </linearGradient>
     <linearGradient id="rlRoad" x1="0" y1="1" x2="0" y2="0">
-      <stop offset="0" stop-color="#0c3f3c" stop-opacity="0.95"/>
-      <stop offset="1" stop-color="#052226" stop-opacity="0.1"/>
+      <stop offset="0" stop-color="#3a1108" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#1a0a07" stop-opacity="0.1"/>
     </linearGradient>
     <linearGradient id="rlMint" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#003d4d"/>
-      <stop offset="1" stop-color="#00c996"/>
+      <stop offset="0" stop-color="#870000"/>
+      <stop offset="1" stop-color="#ff5a3c"/>
     </linearGradient>
     <radialGradient id="rlGlow" cx="0.5" cy="0.62" r="0.55">
-      <stop offset="0" stop-color="#00c996" stop-opacity="0.24"/>
-      <stop offset="1" stop-color="#00c996" stop-opacity="0"/>
+      <stop offset="0" stop-color="#ff5a3c" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#ff5a3c" stop-opacity="0"/>
     </radialGradient>
     <pattern id="rlGrid" width="60" height="60" patternUnits="userSpaceOnUse">
-      <path d="M60 0H0V60" fill="none" stroke="#7fe9cf" stroke-opacity="0.05" stroke-width="1"/>
+      <path d="M60 0H0V60" fill="none" stroke="#ffc9b5" stroke-opacity="0.05" stroke-width="1"/>
     </pattern>
   </defs>
 
@@ -27,15 +27,15 @@
   <rect width="1200" height="750" fill="url(#rlGlow)"/>
 
   <!-- horizon -->
-  <line x1="0" y1="300" x2="1200" y2="300" stroke="#00c996" stroke-opacity="0.18" stroke-width="1.5"/>
+  <line x1="0" y1="300" x2="1200" y2="300" stroke="#ff5a3c" stroke-opacity="0.18" stroke-width="1.5"/>
 
   <!-- road -->
   <path d="M600 300 L910 750 H290 Z" fill="url(#rlRoad)"/>
-  <path d="M600 300 L910 750" fill="none" stroke="#00c996" stroke-opacity="0.55" stroke-width="3"/>
-  <path d="M600 300 L290 750" fill="none" stroke="#00c996" stroke-opacity="0.55" stroke-width="3"/>
+  <path d="M600 300 L910 750" fill="none" stroke="#ff5a3c" stroke-opacity="0.55" stroke-width="3"/>
+  <path d="M600 300 L290 750" fill="none" stroke="#ff5a3c" stroke-opacity="0.55" stroke-width="3"/>
 
   <!-- lane dashes -->
-  <g stroke="#8bffdd" stroke-opacity="0.5" stroke-width="6" stroke-linecap="round">
+  <g stroke="#ffb199" stroke-opacity="0.5" stroke-width="6" stroke-linecap="round">
     <path d="M600 330 L600 372"/>
     <path d="M600 410 L600 466"/>
     <path d="M600 512 L600 590"/>
@@ -44,23 +44,23 @@
 
   <!-- agent -->
   <g transform="translate(600 610)">
-    <rect x="-46" y="-30" width="92" height="60" rx="16" fill="#04211f" stroke="url(#rlMint)" stroke-width="3"/>
-    <rect x="-24" y="-16" width="48" height="20" rx="8" fill="#00c996" fill-opacity="0.35"/>
-    <circle cx="-30" cy="34" r="8" fill="#00c996" fill-opacity="0.85"/>
-    <circle cx="30" cy="34" r="8" fill="#00c996" fill-opacity="0.85"/>
+    <rect x="-46" y="-30" width="92" height="60" rx="16" fill="#170907" stroke="url(#rlMint)" stroke-width="3"/>
+    <rect x="-24" y="-16" width="48" height="20" rx="8" fill="#ff5a3c" fill-opacity="0.35"/>
+    <circle cx="-30" cy="34" r="8" fill="#ff5a3c" fill-opacity="0.85"/>
+    <circle cx="30" cy="34" r="8" fill="#ff5a3c" fill-opacity="0.85"/>
   </g>
-  <ellipse cx="600" cy="672" rx="150" ry="26" fill="#00c996" fill-opacity="0.14"/>
+  <ellipse cx="600" cy="672" rx="150" ry="26" fill="#ff5a3c" fill-opacity="0.14"/>
 
   <!-- reward curve -->
   <g transform="translate(92 108)">
     <path d="M0 210 C 90 205, 140 150, 210 156 S 320 92, 380 40" fill="none" stroke="url(#rlMint)" stroke-width="4" stroke-linecap="round"/>
-    <path d="M0 210 C 90 205, 140 150, 210 156 S 320 92, 380 40 L380 240 L0 240 Z" fill="#00c996" fill-opacity="0.1"/>
-    <circle cx="380" cy="40" r="6" fill="#00c996"/>
-    <text x="0" y="20" fill="#8bffdd" fill-opacity="0.75" font-family="monospace" font-size="17" letter-spacing="4">EPISODE REWARD</text>
+    <path d="M0 210 C 90 205, 140 150, 210 156 S 320 92, 380 40 L380 240 L0 240 Z" fill="#ff5a3c" fill-opacity="0.1"/>
+    <circle cx="380" cy="40" r="6" fill="#ff5a3c"/>
+    <text x="0" y="20" fill="#ffb199" fill-opacity="0.75" font-family="monospace" font-size="17" letter-spacing="4">EPISODE REWARD</text>
   </g>
 
   <!-- steering wheel ring -->
-  <g transform="translate(1030 150)" fill="none" stroke="#00c996" stroke-opacity="0.45">
+  <g transform="translate(1030 150)" fill="none" stroke="#ff5a3c" stroke-opacity="0.45">
     <circle r="52" stroke-width="2.5"/>
     <path d="M-52 0 H52" stroke-width="2"/>
     <path d="M0 0 V52" stroke-width="2"/>
