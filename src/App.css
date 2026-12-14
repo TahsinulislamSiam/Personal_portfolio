@@ -1602,6 +1602,19 @@
   }
 }
 
+/* ------------------------------ large screens ---------------------------- */
+@media (min-width: 1600px) {
+  :root {
+    --shell: 1280px;
+  }
+  .hero__inner {
+    max-width: 1120px;
+  }
+  .projects__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 /* --------------------- touch devices & small screens -------------------- */
 @media (max-width: 940px), (pointer: coarse) {
   /* comfortable 44px tap targets for inline links */
@@ -1684,6 +1697,10 @@
 
 /* phones: long badge wraps to two lines without a lopsided pill */
 @media (max-width: 480px) {
+  .marquee {
+    mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent);
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent);
+  }
   .hero__badge {
     font-size: 0.63rem;
     letter-spacing: 0.07em;
