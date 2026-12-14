@@ -315,13 +315,18 @@ export const learning = [
 export const timeline = [
   {
     period: '2026',
-    title: 'Building a public portfolio of work',
-    text: 'Turning projects into documented case studies with real code behind them.',
+    title: 'Building modern websites',
+    text: 'Designing and shipping modern, responsive sites and web apps — React, Tailwind, real APIs, deployed and documented.',
   },
   {
     period: '2025',
     title: 'Deeper into ML & RL research',
     text: 'Model training practice plus reinforcement learning experiments in autonomous vehicle simulation.',
+  },
+  {
+    period: '2024',
+    title: 'Diving into web development',
+    text: 'Started building pages for real: HTML, CSS and JavaScript first, then React — and never really stopped.',
   },
   {
     period: '2023',
