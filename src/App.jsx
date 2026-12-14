@@ -5,13 +5,12 @@ import About from './components/About';
 import Skills from './components/Skills';
 import Projects from './components/Projects';
 import Journey from './components/Journey';
-import Certifications from './components/Certifications';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import { useReveal, useActiveSection } from './hooks/useReveal';
 import './App.css';
 
-const SECTION_IDS = ['about', 'skills', 'work', 'journey', 'certificates', 'contact'];
+const SECTION_IDS = ['about', 'skills', 'work', 'journey', 'contact'];
 
 export default function App() {
   useReveal();
@@ -30,7 +29,8 @@ export default function App() {
         <Skills />
         <Projects />
         <Journey />
-        <Certifications />
+        {/* Certificates section is parked for now — re-add <Certifications /> and the
+            nav entry in Nav.jsx once the real certificates are in content.js. */}
         <Contact />
       </main>
       <Footer />

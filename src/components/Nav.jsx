@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { certifications, profile } from '../data/content';
+import { profile } from '../data/content';
 import Logo from './Logo';
 
 const links = [
@@ -7,8 +7,7 @@ const links = [
   { id: 'skills', label: 'Skills' },
   { id: 'work', label: 'Projects' },
   { id: 'journey', label: 'Journey' },
-  // Only shown once there is at least one certificate in content.js
-  { id: 'certificates', label: 'Certificates', show: certifications.length > 0 },
+  // Certificates section is parked for now; add it back with the section in App.jsx.
   { id: 'contact', label: 'Contact' },
 ].filter((l) => l.show !== false);
 
