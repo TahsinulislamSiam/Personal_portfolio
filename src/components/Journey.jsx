@@ -41,16 +41,21 @@ export default function Journey() {
             ))}
           </div>
 
-          <ol className="timeline reveal">
-            {timeline.map((t) => (
-              <li className="timeline__item" key={t.title}>
-                <span className="timeline__dot" aria-hidden="true" />
-                <p className="timeline__period">{t.period}</p>
-                <h3 className="timeline__title">{t.title}</h3>
-                <p className="timeline__text">{t.text}</p>
-              </li>
-            ))}
-          </ol>
+          <div className="timeline-wrap reveal">
+            {/* the light that travels down the 2026 → 2023 spine */}
+            <span className="timeline__spark" aria-hidden="true" />
+
+            <ol className="timeline">
+              {timeline.map((t) => (
+                <li className="timeline__item" key={t.title}>
+                  <span className="timeline__dot" aria-hidden="true" />
+                  <p className="timeline__period">{t.period}</p>
+                  <h3 className="timeline__title">{t.title}</h3>
+                  <p className="timeline__text">{t.text}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
         </div>
       </div>
     </section>

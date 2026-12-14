@@ -1025,13 +1025,100 @@
   font-size: 0.9rem;
   font-weight: 500;
 }
+.timeline-wrap {
+  position: relative;
+}
+
 .timeline {
   position: relative;
   display: grid;
   gap: 26px;
   padding-left: 26px;
-  border-left: 1px solid var(--line);
   list-style: none;
+}
+
+/* The 2026 → 2023 spine: a faint track, a line that draws itself in from the top
+   when the section arrives, and a light that runs down it. */
+.timeline::before,
+.timeline::after {
+  content: '';
+  position: absolute;
+  left: -1px;
+  top: 9px;
+  bottom: 9px;
+  width: 1px;
+}
+.timeline::before {
+  background: var(--line);
+}
+.timeline::after {
+  left: -1.5px;
+  width: 2px;
+  border-radius: 2px;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 106, 61, 0.08),
+    rgba(255, 106, 61, 0.85) 10%,
+    rgba(255, 138, 99, 1) 50%,
+    rgba(255, 106, 61, 0.85) 90%,
+    rgba(255, 106, 61, 0.08)
+  );
+  box-shadow: 0 0 10px rgba(255, 106, 61, 0.35);
+  transform: scaleY(0);
+  transform-origin: top center;
+  transition: transform 1.6s cubic-bezier(0.22, 0.61, 0.36, 1) 0.15s;
+  will-change: transform;
+}
+.timeline-wrap.is-in .timeline::after {
+  transform: scaleY(1);
+}
+
+.timeline__spark {
+  position: absolute;
+  left: -4px;
+  top: 9px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ffd3c5;
+  box-shadow:
+    0 0 10px 2px rgba(255, 106, 61, 0.8),
+    0 0 26px 8px rgba(255, 106, 61, 0.22);
+  opacity: 0;
+  z-index: 2;
+  pointer-events: none;
+  animation: timeline-spark 6s cubic-bezier(0.42, 0, 0.58, 1) 1.9s infinite;
+}
+
+@keyframes timeline-spark {
+  0% {
+    top: 24px;
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  10% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  86% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    top: calc(100% - 28px);
+    opacity: 0;
+    transform: scale(0.5);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .timeline__spark {
+    display: none;
+  }
+  .timeline::after {
+    transition: none;
+    transform: scaleY(1);
+  }
 }
 .timeline__item {
   position: relative;
