@@ -907,14 +907,64 @@
   color: var(--accent-2);
   border-color: var(--accent-2);
 }
-.projects__note {
-  margin-top: 22px;
-  font-size: 0.85rem;
+/* "more projects" call to action, under the project grid */
+.projects__more {
+  position: relative;
+  margin-top: clamp(22px, 3vw, 34px);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(18px, 3vw, 34px);
+  padding: clamp(22px, 3vw, 34px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg, 20px);
+  background:
+    radial-gradient(120% 160% at 100% 0%, rgba(255, 106, 61, 0.14), transparent 62%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.012));
+  overflow: hidden;
+}
+.projects__more::after {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 3px;
+  background: var(--grad-btn, linear-gradient(180deg, #ff6a3d, #b81b0c));
+}
+.projects__more-copy {
+  min-width: 0;
+  max-width: 62ch;
+}
+.projects__more .eyebrow {
+  margin-bottom: 12px;
+}
+.projects__more-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 2.2vw, 1.55rem);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--text);
+}
+.projects__more-text {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  line-height: 1.6;
   color: var(--text-mute);
 }
-.projects__note a {
-  color: var(--accent-2);
-  border-bottom: 1px solid rgba(255, 106, 61, 0.35);
+.projects__more-btn {
+  flex-shrink: 0;
+}
+
+@media (max-width: 720px) {
+  .projects__more {
+    align-items: flex-start;
+  }
+  .projects__more-btn {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+    word-break: break-word;
+  }
 }
 
 /* -------------------------------- journey ------------------------------- */
@@ -1408,7 +1458,7 @@
   .cert__link,
   .contact__links a,
   .contact__links span,
-  .projects__note a,
+  .projects__more-btn,
   .footer__top {
     display: inline-flex;
     align-items: center;

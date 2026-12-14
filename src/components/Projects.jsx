@@ -76,11 +76,11 @@ export default function Projects() {
         <div className="skills__head reveal">
           <div>
             <p className="eyebrow">Selected work</p>
-            <h2 className="section-title">Projects &amp; research</h2>
+            <h2 className="section-title">Things I&apos;ve built</h2>
           </div>
           <p className="section-lead">
-            A mix of shipped code, analysis and research. Each card says what the work actually
-            involved — not just the tech stack.
+            Six projects that are actually deployed or finished — each card says what the work
+            involved, not just the tech stack.
           </p>
         </div>
 
@@ -90,13 +90,25 @@ export default function Projects() {
           ))}
         </div>
 
-        <p className="projects__note reveal">
-          More experiments live on{' '}
-          <a href={profile.github} target="_blank" rel="noreferrer">
-            GitHub
+        <div className="projects__more reveal">
+          <div className="projects__more-copy">
+            <p className="eyebrow">— beyond this page</p>
+            <h3 className="projects__more-title">More projects on my GitHub</h3>
+            <p className="projects__more-text">
+              Coursework, prototypes and older builds that did not make the shortlist above all
+              live in the open — source, commits and the messy first drafts included.
+            </p>
+          </div>
+
+          <a
+            className="btn btn--primary projects__more-btn"
+            href={profile.github}
+            target="_blank"
+            rel="noreferrer"
+          >
+            Visit github.com/TahsinulislamSiam <Icon name="external" size={15} />
           </a>
-          .
-        </p>
+        </div>
       </div>
     </section>
   );
