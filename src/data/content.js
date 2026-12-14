@@ -134,8 +134,68 @@ export const projects = [
       { label: 'Repository', href: 'https://github.com/TahsinulislamSiam/FixFlow-Smart-Management-system-SaaS' },
     ],
     image: '/projects/fixflow.jpg',
-    imageAlt: 'FixFlow landing page and reporter sign-in screen',
+    imageAlt: 'FixFlow landing page in warm cream and amber with the reporter sign-in card',
     featured: true,
+  },
+  {
+    title: 'Personal Learning Center — Learning Workspace',
+    year: '2026',
+    category: 'Full-stack / Personal Knowledge',
+    summary:
+      'A private learning workspace: bring in any document you study from, keep certifications with their proof and expiry dates, and plan the classes and deadlines you must not forget — all on one local machine.',
+    bullets: [
+      'Gmail-verified accounts: six-digit code by email, hashed codes with expiry and resend cooldown, bcrypt passwords and JWT sessions',
+      'Accepts any file at all — PDFs, Office, .pbix, .ipynb, media, archives — and previews PDF, image, audio, video, text, code, CSV tables and Jupyter notebooks in the app',
+      'Certifications show Valid / Expires in N days / Expired from their dates, with the scanned proof attached',
+      'Schedule groups classes, deadlines and study blocks by day, with reminder lead times and overdue items surfaced on the dashboard',
+    ],
+    tags: ['React', 'Vite', 'Tailwind CSS', 'Express', 'Prisma', 'SQLite', 'JWT'],
+    links: [
+      { label: 'Live demo', href: 'https://personal-learning-center.netlify.app/' },
+      { label: 'Repository', href: 'https://github.com/TahsinulislamSiam/Personal_Blended_Learning' },
+    ],
+    image: '/projects/personal-learning-center.jpg',
+    imageAlt: 'Personal Learning Center sign-in page with a shelf illustration and the sign-in card',
+  },
+  {
+    title: 'Admission Co-Pilot — University Admission Platform',
+    year: '2026',
+    category: 'Full-stack / Bilingual EdTech',
+    summary:
+      'A Bangla–English admission companion for Bangladeshi applicants: verified university guides, RAG question search, mock tests and live fee checks — all served by a proxied API so no token ever reaches the browser.',
+    bullets: [
+      'Bilingual UI (Bangla / EN) with student and admin roles over a Drizzle + PostgreSQL schema',
+      'Question search and mock tests go through server-side proxies to an external RAG/LLM bank',
+      'Live private-university fees: one small parser per site, validated against captured page fixtures, 6-hour cache, last-good fallback',
+      'QS rankings ingested automatically — the live edition is discovered, so no one types positions in',
+    ],
+    tags: ['React', 'Express', 'Drizzle ORM', 'PostgreSQL', 'TanStack Query', 'i18next'],
+    links: [
+      { label: 'Live demo', href: 'https://admission-co-pilot.vercel.app/' },
+      { label: 'Repository', href: 'https://github.com/TahsinulislamSiam/Admission-Co-pilot' },
+    ],
+    image: '/projects/admission-copilot.jpg',
+    imageAlt: 'Admission Co-Pilot Bangla landing page with headline and start buttons',
+  },
+  {
+    title: 'Law.BD — Lawyer Booking Platform',
+    year: '2025',
+    category: 'Frontend / Booking System',
+    summary:
+      'Browse verified lawyers across Bangladesh and book a consultation: a two-step booking flow with NID validation, a 25% advance through a demo gateway, and a printable confirmation.',
+    bullets: [
+      'React Router 7 data router with loaders across 8 routes, including an admin panel behind env credentials',
+      'Two-step booking — details with 10/13/17-digit NID checks, then a demo bKash / Rocket / card advance',
+      'Confirmation and PDF receipt generate a reference, advance paid and balance due at the meeting',
+      'Bookings persist in the browser, and failed lawyer images fall back to a local asset',
+    ],
+    tags: ['React', 'Vite', 'Tailwind CSS', 'React Router', 'daisyUI', 'jsPDF'],
+    links: [
+      { label: 'Live demo', href: 'https://bd-lawyeronline-booking.netlify.app/' },
+      { label: 'Repository', href: 'https://github.com/TahsinulislamSiam/BD-Lawyer-Online-Platform' },
+    ],
+    image: '/projects/lawyer-bd.jpg',
+    imageAlt: 'Law.BD home page listing verified lawyers with booking call to action',
   },
   {
     title: 'Gadget_Mania — Gadget Storefront',
