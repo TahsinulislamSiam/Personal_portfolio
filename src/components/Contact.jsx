@@ -1,7 +1,22 @@
+import { useState } from 'react';
 import { profile } from '../data/content';
+import { copyText, openMailto } from '../lib/email';
 import Icon from './Icon';
 
 export default function Contact() {
+  const [copyState, setCopyState] = useState('idle');
+
+  async function onCopyEmail() {
+    let ok = false;
+    try {
+      ok = await copyText(profile.email);
+    } catch {
+      ok = false;
+    }
+    setCopyState(ok ? 'copied' : 'failed');
+    window.setTimeout(() => setCopyState('idle'), ok ? 2200 : 5000);
+  }
+
   return (
     <section className="section section--hairline contact" id="contact">
       <div className="shell">
@@ -17,9 +32,25 @@ export default function Contact() {
           </p>
 
           <div className="contact__actions">
-            <a className="btn btn--primary" href={`mailto:${profile.email}`}>
+            <a
+              className="btn btn--primary"
+              href={`mailto:${profile.email}`}
+              onClick={(event) => {
+                event.preventDefault();
+                openMailto(profile.email);
+              }}
+            >
               <Icon name="mail" size={16} /> {profile.email}
             </a>
+            <button
+              type="button"
+              className="btn btn--ghost contact__copy"
+              onClick={onCopyEmail}
+              aria-label={`Copy ${profile.email} to the clipboard`}
+            >
+              <Icon name={copyState === 'copied' ? 'check' : 'copy'} size={16} />{' '}
+              {copyState === 'copied' ? 'Copied' : 'Copy'}
+            </button>
             <a
               className="btn btn--ghost"
               href={profile.resume}
@@ -28,6 +59,13 @@ export default function Contact() {
               <Icon name="download" size={16} /> Download CV
             </a>
           </div>
+
+          {copyState === 'failed' ? (
+            <p className="contact__copy-fail">
+              The browser blocked the clipboard — the address is{' '}
+              <strong>{profile.email}</strong>
+            </p>
+          ) : null}
 
           <ul className="contact__links">
             <li>

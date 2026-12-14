@@ -1,0 +1,118 @@
+.email-fallback {
+  position: fixed;
+  left: 50%;
+  bottom: max(18px, env(safe-area-inset-bottom));
+  z-index: 60;
+  width: min(420px, calc(100vw - 32px));
+  transform: translateX(-50%);
+  padding: 14px 16px 13px;
+  border: 1px solid rgba(255, 138, 99, 0.35);
+  border-radius: 16px;
+  background:
+    radial-gradient(120% 150% at 100% 0%, rgba(255, 106, 61, 0.16), transparent 60%),
+    #150b09;
+  box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.85);
+  color: #f3e8e2;
+  animation: email-fallback-in 0.28s cubic-bezier(0.3, 1.2, 0.5, 1) both;
+}
+
+@keyframes email-fallback-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 14px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+.email-fallback__head {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  color: #ffb199;
+}
+
+.email-fallback__head p {
+  margin: 0;
+  flex: 1;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: #e7d8d1;
+}
+
+.email-fallback__close {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  margin: -3px -4px 0 0;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #c9b5ac;
+  cursor: pointer;
+  transition: background 0.2s var(--ease), color 0.2s var(--ease);
+}
+
+.email-fallback__close:hover {
+  background: rgba(255, 255, 255, 0.07);
+  color: #fff;
+}
+
+.email-fallback__address {
+  margin: 9px 0 11px;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: #ffd7c8;
+  word-break: break-all;
+}
+
+.email-fallback__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.email-fallback__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid rgba(255, 138, 99, 0.4);
+  border-radius: 999px;
+  background: rgba(255, 106, 61, 0.08);
+  color: #ffd7c8;
+  font-family: var(--font-display);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition:
+    background 0.2s var(--ease),
+    border-color 0.2s var(--ease),
+    transform 0.2s var(--ease);
+}
+
+.email-fallback__btn:hover {
+  background: rgba(255, 106, 61, 0.18);
+  border-color: rgba(255, 138, 99, 0.75);
+  transform: translateY(-1px);
+}
+
+.email-fallback__btn--solid {
+  background: var(--grad-btn);
+  border-color: rgba(255, 255, 255, 0.16);
+  color: #fff6f3;
+}
+
+@media (max-width: 420px) {
+  .email-fallback__btn {
+    flex: 1 1 auto;
+  }
+}

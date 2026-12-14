@@ -7,6 +7,7 @@ import Projects from './components/Projects';
 import Journey from './components/Journey';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
+import EmailFallback from './components/EmailFallback';
 import { useReveal, useActiveSection } from './hooks/useReveal';
 import './App.css';
 
@@ -34,6 +35,7 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
+      <EmailFallback />
     </div>
   );
 }

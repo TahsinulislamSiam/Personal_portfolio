@@ -2,6 +2,7 @@ import { profile, stats, marqueeTop, marqueeBottom } from '../data/content';
 import Icon from './Icon';
 import Marquee from './Marquee';
 import GradientText from './reactbits/GradientText';
+import { openMailto } from '../lib/email';
 
 export default function Hero() {
   return (
@@ -51,7 +52,14 @@ export default function Hero() {
           <a className="btn btn--primary" href="#work">
             View my work <Icon name="arrow" size={16} />
           </a>
-          <a className="btn btn--ghost" href={`mailto:${profile.email}`}>
+          <a
+            className="btn btn--ghost"
+            href={`mailto:${profile.email}`}
+            onClick={(event) => {
+              event.preventDefault();
+              openMailto(profile.email);
+            }}
+          >
             <Icon name="mail" size={16} /> Get in touch
           </a>
         </div>

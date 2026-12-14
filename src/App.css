@@ -1753,3 +1753,28 @@
     font-size: 1.05rem;
   }
 }
+
+/* --------------------------- copy email button --------------------------- */
+.contact__copy {
+  padding-inline: 18px;
+}
+
+@media (max-width: 420px) {
+  .contact__actions .contact__copy {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+.contact__copy-fail {
+  margin-top: 12px;
+  font-size: 0.82rem;
+  color: var(--text-mute);
+}
+
+.contact__copy-fail strong {
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  user-select: all;
+}

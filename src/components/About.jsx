@@ -1,5 +1,6 @@
 import { profile, highlights, approach } from '../data/content';
 import Icon from './Icon';
+import { openMailto } from '../lib/email';
 
 export default function About() {
   return (
@@ -35,7 +36,14 @@ export default function About() {
                 </a>
               </li>
               <li>
-                <a className="inline-link" href={`mailto:${profile.email}`}>
+                <a
+                  className="inline-link"
+                  href={`mailto:${profile.email}`}
+                  onClick={(event) => {
+                    event.preventDefault();
+                    openMailto(profile.email);
+                  }}
+                >
                   <Icon name="mail" size={16} /> {profile.email}
                 </a>
               </li>
