@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tahsinul Islam Siam — Curriculum Vitae</title>
+    <meta name="description" content="Curriculum vitae of Tahsinul Islam Siam — full-stack developer and data/ML researcher based in Dhaka, Bangladesh." />
+    <style>
+      :root {
+        --ink: #14100f;
+        --body: #34302c;
+        --mute: #6b6560;
+        --line: #dcd7d0;
+        --accent: #a8391f;
+        --paper: #ffffff;
+        --tint: #f7f4ef;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      body {
+        margin: 0;
+        background: #e9e5df;
+        color: var(--body);
+        font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+        font-size: 9.9pt;
+        line-height: 1.44;
+      }
+
+      .sheet {
+        display: flex;
+        flex-direction: column;
+        width: 210mm;
+        margin: 16px auto;
+        padding: 12mm 15mm 10mm;
+        background: var(--paper);
+        box-shadow: 0 18px 40px -20px rgba(20, 16, 15, 0.45);
+      }
+
+      /* ------------------------------- header ------------------------------- */
+      header.cv-head {
+        border-bottom: 2px solid var(--accent);
+        padding-bottom: 7px;
+        margin-bottom: 10px;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 23pt;
+        letter-spacing: -0.02em;
+        line-height: 1.03;
+        color: var(--ink);
+      }
+
+      h1 span.accent {
+        color: var(--accent);
+      }
+
+      .role {
+        margin: 4px 0 6px;
+        font-size: 10pt;
+        font-weight: 600;
+        color: var(--accent);
+      }
+
+      .contact {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 2px 13px;
+        font-size: 8.7pt;
+        color: var(--mute);
+      }
+
+      .contact b {
+        color: var(--body);
+        font-weight: 600;
+      }
+
+      .contact a {
+        color: var(--body);
+        text-decoration: none;
+      }
+
+      /* ------------------------------ sections ------------------------------ */
+      section {
+        margin-top: 10px;
+      }
+
+      h2 {
+        margin: 0 0 5px;
+        font-size: 8.8pt;
+        font-weight: 700;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        color: var(--accent);
+      }
+
+      h2::after {
+        content: '';
+        display: block;
+        height: 1px;
+        margin-top: 3px;
+        background: var(--line);
+      }
+
+      p {
+        margin: 0 0 4px;
+      }
+
+      /* skills */
+      .skills {
+        display: grid;
+        grid-template-columns: 32mm 1fr;
+        gap: 1px 9px;
+        font-size: 9.2pt;
+      }
+
+      .skills dt {
+        font-weight: 700;
+        color: var(--ink);
+      }
+
+      .skills dd {
+        margin: 0;
+      }
+
+      /* items */
+      .item {
+        break-inside: avoid;
+        page-break-inside: avoid;
+        padding: 6px 0 5px;
+        border-top: 1px solid var(--line);
+      }
+
+      .item.first {
+        border-top: 0;
+        padding-top: 0;
+      }
+
+      .item-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 12px;
+      }
+
+      .item-title {
+        margin: 0;
+        font-size: 10.4pt;
+        font-weight: 700;
+        color: var(--ink);
+        letter-spacing: -0.01em;
+      }
+
+      .item-meta {
+        flex: none;
+        font-size: 8.3pt;
+        font-weight: 600;
+        color: var(--mute);
+        white-space: nowrap;
+      }
+
+      .item-sub {
+        margin: 1px 0 3px;
+        font-size: 8.4pt;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--accent);
+      }
+
+      ul.bullets {
+        margin: 2px 0 3px;
+        padding-left: 14px;
+      }
+
+      ul.bullets li {
+        margin-bottom: 1px;
+        font-size: 9.2pt;
+      }
+
+      .tech {
+        margin: 0;
+        font-size: 8.5pt;
+        color: var(--mute);
+      }
+
+      .tech b {
+        color: var(--body);
+        font-weight: 600;
+      }
+
+      a.link {
+        color: var(--accent);
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      .back-link {
+        display: flex;
+        justify-content: flex-end;
+        margin-bottom: 6px;
+        font-size: 8.5pt;
+      }
+
+      .back-link a {
+        color: var(--accent);
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      .foot-note {
+        margin-top: 9px;
+        padding-top: 5px;
+        border-top: 1px solid var(--line);
+        font-size: 8pt;
+        color: var(--mute);
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+      }
+
+      .box {
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        padding: 7px 10px;
+        background: var(--tint);
+        font-size: 9pt;
+      }
+
+      .box h3 {
+        margin: 0 0 3px;
+        font-size: 9pt;
+        color: var(--ink);
+      }
+
+      @page {
+        size: A4;
+        margin: 10mm 0;
+      }
+
+      @media print {
+        body {
+          background: #fff;
+          font-size: 9.4pt;
+        }
+
+        .sheet {
+          width: auto;
+          min-height: 270mm;
+          margin: 0;
+          padding: 0 15mm;
+          box-shadow: none;
+        }
+
+        .foot-note {
+          margin-top: auto;
+        }
+
+        .page-break {
+          break-before: page;
+          page-break-before: always;
+        }
+
+        .back-link {
+          display: none;
+        }
+      }
+
+      @media screen and (max-width: 780px) {
+        .sheet {
+          width: auto;
+          margin: 0;
+          padding: 16px 18px 24px;
+          box-shadow: none;
+        }
+
+        .skills {
+          grid-template-columns: 1fr;
+        }
+
+        .skills dt {
+          margin-top: 4px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- ============================== page one ============================== -->
+    <div class="sheet">
+      <p class="back-link"><a href="/">← Back to portfolio</a></p>
+
+      <header class="cv-head">
+        <h1>Tahsinul Islam <span class="accent">Siam</span></h1>
+        <p class="role">Full-stack Developer &amp; Data / ML Researcher</p>
+        <div class="contact">
+          <span><b>Phone</b> <a href="tel:+8801322716969">01322716969</a></span>
+          <span><b>Email</b> <a href="mailto:mohammadsiam8760@gmail.com">mohammadsiam8760@gmail.com</a></span>
+          <span><b>Location</b> Dhaka, Bangladesh</span>
+          <span><b>GitHub</b> <a href="https://github.com/TahsinulislamSiam">github.com/TahsinulislamSiam</a></span>
+          <span><b>LinkedIn</b> <a href="https://www.linkedin.com/in/tahsinul-islam-639004305/">in/tahsinul-islam-639004305</a></span>
+        </div>
+      </header>
+
+      <section>
+        <h2>Profile</h2>
+        <p>
+          Final-year Software Engineering student working across both sides of a product: React
+          interfaces and solid APIs on one side, data cleaning, model training and reporting on the
+          other. Six deployed or finished projects so far, from a multi-role maintenance SaaS to a
+          Gradio salary-prediction app, plus ongoing reinforcement-learning research for autonomous
+          driving.
+        </p>
+      </section>
+
+      <section>
+        <h2>Technical skills</h2>
+        <dl class="skills">
+          <dt>Languages</dt>
+          <dd>JavaScript, TypeScript, Python, SQL, HTML5, CSS3</dd>
+
+          <dt>Backend &amp; data</dt>
+          <dd>Node.js, Express, NestJS, FastAPI, REST APIs, PostgreSQL, MongoDB, Prisma, Drizzle, SQLite</dd>
+
+          <dt>Frontend</dt>
+          <dd>React, Next.js, Vite, Tailwind CSS, React Router, TanStack Query, responsive layout</dd>
+
+          <dt>Data &amp; ML</dt>
+          <dd>Pandas, NumPy, scikit-learn, TF-IDF, Plotly, Matplotlib, model evaluation, feature engineering</dd>
+
+          <dt>Foundations</dt>
+          <dd>Data structures &amp; algorithms, OOP, design patterns, software architecture, requirements analysis</dd>
+
+          <dt>Research &amp; tools</dt>
+          <dd>Reinforcement learning, autonomous-driving simulation, deep learning and NLP basics; Git, Jupyter, Colab, Gradio, Netlify, Vercel</dd>
+        </dl>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <div class="item first">
+          <div class="item-head">
+            <h3 class="item-title">B.Sc. in Software Engineering</h3>
+            <span class="item-meta">2023 — 2027 (expected)</span>
+          </div>
+          <p class="item-sub">Daffodil International University — Dhaka, Bangladesh</p>
+          <p>
+            Final year, graduating April 2027 · CGPA approximately 3.80 / 4.00 · Coursework in data
+            structures and algorithms, OOP, design patterns, software architecture, databases,
+            machine learning and requirements engineering.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Selected projects</h2>
+
+        <div class="item first">
+          <div class="item-head">
+            <h3 class="item-title">FixFlow — Smart Maintenance SaaS</h3>
+            <span class="item-meta">2026 · Live</span>
+          </div>
+          <p class="item-sub">Full-stack SaaS</p>
+          <p>
+            Report a fault with photos and GPS, let an AI triage engine categorise it, auto-assign
+            the best technician and track the repair with live SLA analytics.
+          </p>
+          <ul class="bullets">
+            <li>Four role-based portals over one PostgreSQL schema; Socket.IO pushes ticket updates and SLA breaches in real time.</li>
+            <li>Transparent skill-and-workload scorer that explains why each technician was chosen.</li>
+          </ul>
+          <p class="tech"><b>Stack</b> React · Node.js · Express · PostgreSQL · Prisma · Socket.IO — <a class="link" href="https://fixflow1.netlify.app/">fixflow1.netlify.app</a> · <a class="link" href="https://github.com/TahsinulislamSiam/FixFlow-Smart-Management-system-SaaS">code</a></p>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <h3 class="item-title">Personal Learning Center — Learning Workspace</h3>
+            <span class="item-meta">2026 · Live</span>
+          </div>
+          <p class="item-sub">Full-stack · Personal knowledge</p>
+          <p>
+            A private workspace for whatever you study from: any document, certifications with
+            proof and expiry dates, and a schedule of classes and deadlines.
+          </p>
+          <ul class="bullets">
+            <li>Gmail-verified sign-up with six-digit codes, bcrypt passwords and JWT sessions.</li>
+            <li>Accepts any file type; previews PDF, image, audio, video, text, code, CSV and Jupyter notebooks in-app.</li>
+          </ul>
+          <p class="tech"><b>Stack</b> React · Vite · Tailwind CSS · Express · Prisma · SQLite · JWT — <a class="link" href="https://personal-learning-center.netlify.app/">live demo</a> · <a class="link" href="https://github.com/TahsinulislamSiam/Personal_Blended_Learning">code</a></p>
+        </div>
+
+      </section>
+
+      <section>
+        <div class="box">
+          <h3>How I work</h3>
+          Understand the problem before choosing the tool · ship the honest version, with its limits
+          stated · measure the result, then explain it in plain language.
+        </div>
+      </section>
+
+      <div class="foot-note">
+        <span>Tahsinul Islam Siam — Curriculum Vitae</span>
+        <span>Page 1 of 2</span>
+      </div>
+    </div>
+
+    <!-- ============================== page two ============================== -->
+    <div class="sheet page-break">
+      <header class="cv-head">
+        <h1 style="font-size: 13pt">Tahsinul Islam <span class="accent">Siam</span></h1>
+        <div class="contact">
+          <span><b>Phone</b> <a href="tel:+8801322716969">01322716969</a></span>
+          <span><b>Email</b> <a href="mailto:mohammadsiam8760@gmail.com">mohammadsiam8760@gmail.com</a></span>
+          <span><b>GitHub</b> <a href="https://github.com/TahsinulislamSiam">github.com/TahsinulislamSiam</a></span>
+        </div>
+      </header>
+
+      <section style="margin-top: 4px">
+        <h2>More projects</h2>
+
+        <div class="item first">
+          <div class="item-head">
+            <h3 class="item-title">Admission Co-Pilot — University Admission Platform</h3>
+            <span class="item-meta">2026 · Live</span>
+          </div>
+          <p class="item-sub">Full-stack · Bilingual EdTech</p>
+          <p>
+            Bangla–English admission companion with verified university guides, RAG question search,
+            mock tests and live fee checks, proxied so no API token reaches the browser.
+          </p>
+          <ul class="bullets">
+            <li>Student and admin roles over a Drizzle + PostgreSQL schema; rankings ingested from the live edition.</li>
+            <li>University fees parsed per site, validated against fixtures, cached six hours with last-good fallback.</li>
+          </ul>
+          <p class="tech"><b>Stack</b> React · Express · Drizzle ORM · PostgreSQL · TanStack Query · i18next — <a class="link" href="https://admission-co-pilot.vercel.app/">live demo</a> · <a class="link" href="https://github.com/TahsinulislamSiam/Admission-Co-pilot">code</a></p>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <h3 class="item-title">JobScope BD — Salary Prediction App</h3>
+            <span class="item-meta">2026</span>
+          </div>
+          <p class="item-sub">Machine learning · Regression</p>
+          <p>
+            End-to-end regression on a 10,200-row job-market dataset, served through a Gradio form
+            that returns an estimated average salary for a described posting.
+          </p>
+          <ul class="bullets">
+            <li>Target built as the mean of salary_min and salary_max; rows missing either bound dropped, duplicates removed.</li>
+            <li>One-hot encoding, median imputation and TF-IDF over title, skills and description in a single scikit-learn pipeline.</li>
+            <li>Linear, Ridge, Decision Tree, Random Forest and Extra Trees compared on MAE, MSE, RMSE and R², chosen by lowest test RMSE.</li>
+          </ul>
+          <p class="tech"><b>Stack</b> Python · scikit-learn · Pandas · TF-IDF · Gradio · Joblib — <a class="link" href="https://github.com/TahsinulislamSiam/Job_Salary_Prediction_using_Gradio">code</a></p>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <h3 class="item-title">Law.BD — Lawyer Booking Platform</h3>
+            <span class="item-meta">2025 · Live</span>
+          </div>
+          <p class="item-sub">Frontend · Booking system</p>
+          <p>
+            Browse verified lawyers across Bangladesh and book a consultation through a two-step
+            flow with NID validation, a 25% advance on a demo gateway and a printable confirmation.
+          </p>
+          <ul class="bullets">
+            <li>React Router 7 data router with loaders across eight routes, admin panel behind env credentials.</li>
+            <li>NID checks at 10, 13 and 17 digits, demo bKash / Rocket / card step, PDF receipt with balance due.</li>
+          </ul>
+          <p class="tech"><b>Stack</b> React · Vite · Tailwind CSS · React Router · daisyUI · jsPDF — <a class="link" href="https://bd-lawyeronline-booking.netlify.app/">live demo</a> · <a class="link" href="https://github.com/TahsinulislamSiam/BD-Lawyer-Online-Platform">code</a></p>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <h3 class="item-title">Gadget_Mania — Gadget Storefront</h3>
+            <span class="item-meta">2025 · Live</span>
+          </div>
+          <p class="item-sub">Frontend · E-commerce</p>
+          <p>
+            Dark-neon storefront for phones, laptops and cameras with faceted browsing, full-text
+            search and a cart and wishlist that survive a refresh.
+          </p>
+          <ul class="bullets">
+            <li>Faceted filters, seven sort modes and search kept in the URL so any view is shareable.</li>
+            <li>Slide-over cart with savings, delivery and free-shipping progress, persisted to localStorage.</li>
+          </ul>
+          <p class="tech"><b>Stack</b> React · Vite · Tailwind CSS · React Router — <a class="link" href="https://gadgetmania1.netlify.app/">live demo</a> · <a class="link" href="https://github.com/TahsinulislamSiam/Gadget_Mania">code</a></p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Research &amp; direction</h2>
+        <div class="item first">
+          <div class="item-head">
+            <h3 class="item-title">Reinforcement learning for autonomous lane keeping</h3>
+            <span class="item-meta">Ongoing</span>
+          </div>
+          <p>
+            A simulated driving environment where an agent learns lane keeping through reward
+            shaping, with logged episode metrics used to compare policy variants. The reward
+            function balances lane centring against steering smoothness, and failure modes are
+            documented rather than hidden behind the best run.
+          </p>
+        </div>
+      </section>
+
+      <div class="foot-note">
+        <span>Available for internships and software engineering roles · Dhaka, Bangladesh</span>
+        <span>Page 2 of 2</span>
+      </div>
+    </div>
+  </body>
+</html>

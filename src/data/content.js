@@ -14,10 +14,10 @@ export const profile = {
   intro:
     "I'm a final-year Software Engineering student at Daffodil International University who likes the messy middle between engineering and analysis — shipping clean interfaces and solid APIs on one side, then training models and building reports that turn raw numbers into decisions on the other.",
   email: 'mohammadsiam8760@gmail.com',
-  phone: '',
+  phone: '01322716969',
   github: 'https://github.com/TahsinulislamSiam',
   linkedin: 'https://www.linkedin.com/in/tahsinul-islam-639004305/',
-  resume: '#',
+  resume: '/Tahsinul-Islam-Siam-CV.pdf',
   availability: 'Open to internships & software engineering roles',
 };
 

@@ -20,7 +20,11 @@ export default function Contact() {
             <a className="btn btn--primary" href={`mailto:${profile.email}`}>
               <Icon name="mail" size={16} /> {profile.email}
             </a>
-            <a className="btn btn--ghost" href={profile.resume}>
+            <a
+              className="btn btn--ghost"
+              href={profile.resume}
+              download="Tahsinul-Islam-Siam-CV.pdf"
+            >
               <Icon name="download" size={16} /> Download CV
             </a>
           </div>

@@ -20,9 +20,26 @@ npm run preview  # preview the production build
 | `public/logo.png` | favicon / apple touch icon (monogram on the navy plate) |
 | `public/logo-og.jpg` | social preview image (`og:image`) — the full TS wordmark banner |
 | `public/portrait.jpg` | About section photo |
+| `public/Tahsinul-Islam-Siam-CV.pdf` | the CV behind the “Download CV” button — regenerated from `public/cv/index.html` |
+| `public/cv/index.html` | print-ready CV page, also live at `/cv/` |
 
 The tile itself is styled in `App.css` under `.logo` — edit its background, rim colour or radius
 there. Swap `logo-mark.png` for a new export to change the mark.
+
+### Regenerating the CV
+
+The CV is a standalone HTML page (`public/cv/index.html`) with print styles for A4, kept in
+sync by hand with `src/data/content.js`. To rebuild the PDF after editing it, open `/cv/`
+(e.g. `npm run preview` → <http://localhost:4173/cv/>) and print it to PDF, or drive headless
+Chrome:
+
+```bash
+npx agent-browser open http://localhost:4173/cv/index.html
+npx agent-browser pdf public/Tahsinul-Islam-Siam-CV.pdf
+```
+
+It is laid out as exactly two A4 pages; check the page count after regenerating, since a longer
+paragraph will push a third page.
 
 ## Everything you edit lives in one file
 
