@@ -746,8 +746,73 @@
     transform 0.35s var(--ease);
 }
 .project:hover {
-  border-color: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 138, 99, 0.28);
   transform: translateY(-3px);
+}
+
+/* ------------------- animated border on project cards ------------------- */
+/* A light that travels once around the frame while the card is hovered
+   or holds keyboard focus. Nothing runs while the card is idle. */
+@property --project-beam {
+  syntax: '<angle>';
+  inherits: false;
+  initial-value: 0deg;
+}
+
+.project::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  border-radius: inherit;
+  padding: 1px;
+  background: conic-gradient(
+    from var(--project-beam),
+    rgba(255, 106, 61, 0) 0deg,
+    rgba(255, 106, 61, 0) 184deg,
+    rgba(255, 106, 61, 0.45) 244deg,
+    rgba(255, 138, 99, 0.95) 302deg,
+    rgba(255, 214, 199, 1) 336deg,
+    rgba(255, 106, 61, 0) 360deg
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#000 0 0) content-box exclude,
+    linear-gradient(#000 0 0);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s var(--ease);
+  animation: project-beam 3.6s linear infinite;
+  animation-play-state: paused;
+}
+
+.project:hover::before,
+.project:focus-within::before {
+  opacity: 1;
+  animation-play-state: running;
+}
+
+@keyframes project-beam {
+  to {
+    --project-beam: 360deg;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project::before {
+    animation: none;
+  }
+  .project:hover::before,
+  .project:focus-within::before {
+    background: linear-gradient(
+      180deg,
+      rgba(255, 138, 99, 0.9),
+      rgba(255, 106, 61, 0.55)
+    );
+  }
 }
 .project__body {
   position: relative;
