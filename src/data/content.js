@@ -178,6 +178,25 @@ export const projects = [
     imageAlt: 'Admission Co-Pilot Bangla landing page with headline and start buttons',
   },
   {
+    title: 'JobScope BD — Salary Prediction App',
+    year: '2026',
+    category: 'Machine Learning / Regression',
+    summary:
+      'An end-to-end regression project on a 10,200-row job-market dataset: clean the data, compare five models, then let anyone type in a posting and get an estimated average salary from a Gradio app.',
+    bullets: [
+      'Built the target as (salary_min + salary_max) / 2, dropping rows without both bounds and removing duplicates so nothing is guessed',
+      'One-hot encoding, median imputation and TF-IDF over title + skills + description wrapped in one scikit-learn pipeline, saved with Joblib',
+      'Compared Linear, Ridge, Decision Tree, Random Forest and Extra Trees regression on MAE, MSE, RMSE and R² — chosen by lowest test RMSE',
+      'Gradio form takes company, location, job type, experience, work arrangement and full description, then returns the predicted salary with its caveats',
+    ],
+    tags: ['Python', 'Scikit-learn', 'Pandas', 'TF-IDF', 'Gradio', 'Joblib'],
+    links: [
+      { label: 'Repository', href: 'https://github.com/TahsinulislamSiam/Job_Salary_Prediction_using_Gradio' },
+    ],
+    image: '/projects/salary-prediction.svg',
+    imageAlt: 'Illustration of a Gradio salary prediction form beside a predicted salary result and model comparison bars',
+  },
+  {
     title: 'Law.BD — Lawyer Booking Platform',
     year: '2025',
     category: 'Frontend / Booking System',
